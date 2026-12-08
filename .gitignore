@@ -1,0 +1,14 @@
+# Build artifacts and binaries
+/target
+**/*.rs.bk
+*.pdb
+
+# IDE and editor configurations
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
